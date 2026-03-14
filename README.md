@@ -1,16 +1,57 @@
-## Hi there 👋
+# 👋 Hola, soy Kristal Gamarra 
 
-<!--
-**kristalgamarra/kristalgamarra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de **Computación e Informática** en Cibertec.  
+💻 Interesada en el desarrollo de software y aplicaciones web.  
+🚀 Actualmente aprendiendo y desarrollando proyectos con diferentes tecnologías.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+
+- 💻 Java
+- 🌐 HTML
+- 🎨 CSS
+- ⚡ JavaScript
+- 🗄️ Git & GitHub
+
+---
+
+## 📂 Proyectos
+
+### 🍽️ Restaurante La Criolla (Sitio Web)
+Sitio web desarrollado con HTML, CSS y JavaScript para la presentación de platos, promociones y contacto de un restaurante.
+
+🔗 Demo del proyecto  
+https://kristalgamarra.github.io/proyecto-restaurante-web/
+
+🔗 Repositorio  
+https://github.com/kristalgamarra/proyecto-restaurante-web
+
+---
+
+### 🏪 Sistema de Ventas de Cerámicos (Java)
+Aplicación de escritorio desarrollada en Java utilizando interfaces gráficas con JFrame y JDialogs.  
+Permite registrar ventas, consultar productos y generar reportes.
+
+🔗 Repositorio  
+https://github.com/kristalgamarra/sistema-ventas-java
+
+---
+
+## 📚 Áreas de aprendizaje
+
+- 💻 Programación (Java)
+- 🌐 Desarrollo Web
+- 🗄️ Base de Datos
+- 📊 Análisis y Diseño de Sistemas
+- 🧠 Algoritmos y Estructuras de Datos
+
+---
+
+## 📫 Contacto
+
+📧 Email: kristal.gamarra@gmail.com
+
+---
+
+⭐ Gracias por visitar mi perfil
